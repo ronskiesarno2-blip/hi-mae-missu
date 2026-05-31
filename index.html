@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FOR MY BABY</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #0b0b0b, #2a0f1f);
+    overflow: hidden;
+    color: white;
+}
+
+.heart {
+    position: absolute;
+    font-size: 22px;
+    animation: floatUp 6s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(100vh); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+}
+
+#letter {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 750px;
+    max-height: 80vh;
+    overflow-y: auto;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 ABOUT YOU (AUTO PLAY + MUTE TRICK) -->
+<iframe id="music"
+width="0" height="0"
+src="https://www.youtube.com/embed/Ta2iN09EL8U?autoplay=1&loop=1&playlist=Ta2iN09EL8U&mute=1&playsinline=1"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<!-- 🌹 hearts -->
+<script>
+function createHearts() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "🌹";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(createHearts, 300);
+</script>
+
+<!-- 💌 button -->
+<div class="center" id="start">
+    <h2>💌 A message for you</h2>
+    <button onclick="openLetter()">Click to Open</button>
+</div>
+
+<!-- 💌 letter -->
+<div id="letter">
+
+Hi Mae,
+
+It's been a month since our last convo... kamusta u? matutuloy ba pag transfer mo? sorry if i'm reaching out againnn haa.
+
+haha sorry kung nag compose me ng gantong letter hahaha. i really missed u alot, honestly every day. i've missed the way you care for me, the way you love me, the way you cheer me up. huhu sana mamimiss mo rin ako, joke.
+
+i've been checking if you're doing great. pinapakinggan ko parinn yung vm mo sakinn haha. naka full braces nako 😝.
+
+Kidding aside, i've missed you alot. But for now, i know na marami pa us kaylangan iaccomplish. you know naman naa, i'm always here for you diba? i'm your number one fan. if may problems ka, rant ka sakinn. namiss ko rinnn yung random ranttt mu huhuuuuu.
+
+Good luck sa journey moo. iba pa naman na curriculum nyo haha, joke. Always study well, pray to GOD always. i'm always hoping for your promise. i'm always here waiting for u and also creating my best version haha. pag doctor na me, lilibot tayo sa buong mundo haha.
+
+I don't really know how to explain it properly, but even after a month, nothing really changed for me. i still think of you in small moments, i still wonder how your day went, and i still find myself hoping you're okay.
+
+Missualot super, mybaby!
+
+Hindi man ngayon, but i hope someday we'll find our way back to each other because i won't let my self love anyone else. Hihintayin kita, my future Flight Attendant 🫡🛫.
+
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+}
+</script>
+
+</body>
+</html>
